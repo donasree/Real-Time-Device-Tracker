@@ -9,8 +9,8 @@ Dynamic tooltips displaying user IDs.
 Responsive design with smooth user experience.
 
 # Technologies Used
-Node.js: JavaScript runtime for building the server.
-Express: Web framework for Node.js.
-Socket.IO: Enables real-time bidirectional communication between clients and server.
-Leaflet: Open-source JavaScript library for interactive maps.
-HTML/CSS: For the frontend structure and styling.
+1. Node.js: JavaScript runtime for building the server.
+2. Express: Web framework for Node.js.
+3. Socket.IO: Enables real-time bidirectional communication between clients and server.
+4. Leaflet: Open-source JavaScript library for interactive maps.
+5. HTML/CSS: For the frontend structure and styling.
