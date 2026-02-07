@@ -23,7 +23,7 @@ const map = L.map("map").setView([0, 0], 16);
 
 // Add a tile layer to the map
 L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
-    attribution: "StreetMap-byPayalKri"
+    attribution: "StreetMap-byDona"
 }).addTo(map);
 
 // Store markers by user ID
@@ -49,4 +49,5 @@ socket.on("user-disconnected", (id) => {
         map.removeLayer(markers[id]);
         delete markers[id];
     }
+
 });
